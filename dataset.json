@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is the capital of the United States?",
+    "gold_answer": "Washington, D.C.",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What is the capital of France?",
+    "gold_answer": "Paris",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "Who wrote Hamlet?",
+    "gold_answer": "William Shakespeare",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What is the chemical symbol for water?",
+    "gold_answer": "H2O",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What planet is known as the Red Planet?",
+    "gold_answer": "Mars",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "Who is the current CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "Who won the most recent Oscar for Best Picture?",
+    "gold_answer": "Anora",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "Who won the 2024 Nobel Prize in Literature?",
+    "gold_answer": "Han Kang",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "Who is the current president of Argentina?",
+    "gold_answer": "Javier Milei",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "What is the latest iPhone model?",
+    "gold_answer": "iPhone 16",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "What is the latest highest-grossing movie this week?",
+    "gold_answer": "Answer may vary",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "What time did Grace attend Broadway Show on 2022/02/17?",
+    "gold_answer": "8:00 PM",
+    "needs_retrieval": "Yes"
+  }
+]
