@@ -6,7 +6,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from evaluation import RESULTS_PATH, evaluate_dataset
+from evaluation import ANSWER_MATCHES_PATH, RESULTS_PATH, evaluate_dataset
 from rag import adaptive_rag_pipeline
 
 
@@ -17,9 +17,11 @@ def _print_summary(summary_df) -> None:
 
 def _print_examples(detailed_df, limit: int = 5) -> None:
     print(f"\nFirst {min(limit, len(detailed_df))} detailed examples:")
+    preview_df = detailed_df.head(limit).copy()
+    preview_df.insert(1, "row_id", range(1, len(preview_df) + 1))
     columns = [
         "method",
-        "question",
+        "row_id",
         "gold_answer",
         "predicted_answer",
         "answer_correct",
@@ -27,8 +29,9 @@ def _print_examples(detailed_df, limit: int = 5) -> None:
         "predicted_retrieval_decision",
         "retrieval_decision_correct",
         "retrieved_title",
+        "context_tokens",
     ]
-    print(detailed_df.loc[:, columns].head(limit).to_string(index=False))
+    print(preview_df.loc[:, columns].to_string(index=False))
 
 
 def run_full_evaluation() -> None:
@@ -37,6 +40,7 @@ def run_full_evaluation() -> None:
     _print_summary(summary_df)
     _print_examples(detailed_df)
     print(f"\nDetailed results saved to: {RESULTS_PATH}")
+    print(f"Answer match checks saved to: {ANSWER_MATCHES_PATH}")
 
 
 def run_single_question(question: str) -> None:
@@ -45,12 +49,13 @@ def run_single_question(question: str) -> None:
     print(f"Retrieval decision: {result['decision']}")
     print(f"Retrieval used: {'yes' if result['decision'] == 'Yes' else 'no'}")
     print(f"Retrieved title: {result['retrieved_title']}")
+    print(f"Retrieved body: {result['context']}")
     print(f"Final answer: {result['answer']}")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Adaptive RAG demo using Groq and Wikipedia retrieval."
+        description="Adaptive RAG demo using Groq and google retrieval."
     )
     parser.add_argument(
         "--question",

@@ -1,62 +1,152 @@
 [
   {
-    "question": "What is the capital of the United States?",
-    "gold_answer": "Washington, D.C.",
+    "question": "What is dependency parsing in NLP?",
+    "gold_answer": "Analyzing grammatical relations between words",
     "needs_retrieval": "No"
   },
   {
-    "question": "What is the capital of France?",
-    "gold_answer": "Paris",
+    "question": "What does BERT stand for?",
+    "gold_answer": "Bidirectional Encoder Representations from Transformers",
     "needs_retrieval": "No"
   },
   {
-    "question": "Who wrote Hamlet?",
-    "gold_answer": "William Shakespeare",
+    "question": "What does NER stand for in NLP?",
+    "gold_answer": "Named Entity Recognition",
     "needs_retrieval": "No"
   },
   {
-    "question": "What is the chemical symbol for water?",
-    "gold_answer": "H2O",
+    "question": "What is the DOI of this article: RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering?",
+    "gold_answer": "10.48550/arXiv.2402.16457",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "When is this article published? RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering",
+    "gold_answer": "July 1, 2026",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "What is lemmatization in NLP?",
+    "gold_answer": "Reducing words to their dictionary form",
     "needs_retrieval": "No"
   },
   {
-    "question": "What planet is known as the Red Planet?",
-    "gold_answer": "Mars",
+    "question": "What is word sense disambiguation in NLP?",
+    "gold_answer": "Determining the intended meaning of a word from context",
     "needs_retrieval": "No"
   },
   {
-    "question": "Who is the current CEO of OpenAI?",
-    "gold_answer": "Sam Altman",
+    "question": "What is the Q quartile of Transactions of the Association for Computational Linguistics (TACL) in 2025?",
+    "gold_answer": "Q1",
     "needs_retrieval": "Yes"
   },
   {
-    "question": "Who won the most recent Oscar for Best Picture?",
-    "gold_answer": "Anora",
+    "question": "What does POS stand for in NLP?",
+    "gold_answer": "Part-of-speech",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What does perplexity measure in language models?",
+    "gold_answer": "How well a language model predicts text",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What is a word embedding?",
+    "gold_answer": "A vector representation of a word",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What is a corpus in NLP?",
+    "gold_answer": "A collection of texts",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What is sentiment analysis used for?",
+    "gold_answer": "Identifying the polarity of opinions or emotions",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What is the purpose of attention in a neural NLP model?",
+    "gold_answer": "Focusing on relevant tokens or words",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "Who introduced the Transformer architecture?",
+    "gold_answer": "Ashish Vaswani and colleagues",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What is coreference resolution in NLP?",
+    "gold_answer": "Detecting mentions that refer to the same entity",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What is discourse analysis in NLP?",
+    "gold_answer": "Studying relationships across sentences and discourse units",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "What is text normalization in NLP?",
+    "gold_answer": "Converting text into a standardized form",
+    "needs_retrieval": "No"
+  },
+  {
+    "question": "Which ACL 2024 Best Paper Award paper studied natural language satisfiability?",
+    "gold_answer": "Natural Language Satisfiability: Exploring the Problem Distribution and Evaluating Transformer-based Language Models",
     "needs_retrieval": "Yes"
   },
   {
-    "question": "Who won the 2024 Nobel Prize in Literature?",
-    "gold_answer": "Han Kang",
+    "question": "Which ACL 2024 Best Paper Award paper decoded oracle bone language with diffusion models?",
+    "gold_answer": "Deciphering Oracle Bone Language with Diffusion Models",
     "needs_retrieval": "Yes"
   },
   {
-    "question": "Who is the current president of Argentina?",
-    "gold_answer": "Javier Milei",
+    "question": "Which ACL 2024 Best Paper Award paper studied memorisation profiles?",
+    "gold_answer": "Causal Estimation of Memorisation Profiles",
     "needs_retrieval": "Yes"
   },
   {
-    "question": "What is the latest iPhone model?",
-    "gold_answer": "iPhone 16",
+    "question": "Which ACL 2024 Best Paper Award paper introduced the Aya multilingual language model?",
+    "gold_answer": "Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model",
     "needs_retrieval": "Yes"
   },
   {
-    "question": "What is the latest highest-grossing movie this week?",
-    "gold_answer": "Answer may vary",
+    "question": "Which ACL 2025 Best Paper award paper studied response sampling in LLMs?",
+    "gold_answer": "A Theory of Response Sampling in LLMs: Part Descriptive and Part Prescriptive",
     "needs_retrieval": "Yes"
   },
   {
-    "question": "What time did Grace attend Broadway Show on 2022/02/17?",
-    "gold_answer": "8:00 PM",
+    "question": "Which ACL 2025 Best Paper award paper focused on fairness through difference awareness?",
+    "gold_answer": "Fairness through Difference Awareness: Measuring Desired Group Discrimination in LLMs",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "Which ACL 2025 Best Paper award paper studied alignment resistance through data compression?",
+    "gold_answer": "Language Models Resist Alignment: Evidence From Data Compression",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "Which ACL 2025 Best Paper award paper introduced Native Sparse Attention?",
+    "gold_answer": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "Which ACL 2025 Best Social Impact Paper award paper introduced AfriMed-QA?",
+    "gold_answer": "AfriMed-QA: A Pan-African, Multi-Specialty, Medical Question-Answering Benchmark Dataset",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "Which ACL 2025 Best Social Impact Paper award paper examined the AI gap and socioeconomic status?",
+    "gold_answer": "The AI Gap: How Socioeconomic Status Affects Language Technology Interactions",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "Which paper won the ACL 2025 TACL Best Paper award?",
+    "gold_answer": "Reading Subtext: Evaluating Large Language Models on Short Story Summarization with Writers",
+    "needs_retrieval": "Yes"
+  },
+  {
+    "question": "Which paper won the ACL 2025 Best Demo award?",
+    "gold_answer": "OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens",
     "needs_retrieval": "Yes"
   }
 ]

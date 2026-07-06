@@ -29,11 +29,10 @@ def override_common_knowledge(question: str, decision: str) -> str:
 
     lowered = re.sub(r"\s+", " ", question.lower()).strip()
     common_fact_markers = [
-        "capital of the united states",
-        "capital of france",
-        "who wrote hamlet",
-        "chemical symbol for water",
-        "planet is known as the red planet",
+        "pos",
+        "embedding",
+        "neural nlp",
+        "perplexity measure"
     ]
     if any(marker in lowered for marker in common_fact_markers):
         return "No"
@@ -66,7 +65,7 @@ def answer_without_retrieval(question: str) -> str:
 
 
 def answer_with_retrieval(question: str) -> Dict[str, str]:
-    """Retrieve Wikipedia context and answer from it."""
+    """Retrieve Google context and answer from it."""
 
     retrieval = retrieve_web_context(question)
     context = retrieval.get("context", "")

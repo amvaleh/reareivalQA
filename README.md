@@ -19,7 +19,7 @@ A retrieval-augmented system should not retrieve for every question. Some questi
 The adaptive pipeline uses a TA-ARE-style prompt to ask whether external retrieval is necessary. This is a lightweight approximation of the retrieval decision behavior studied in RetrievalQA-like adaptive RAG settings.
 
 ## Setup
-
+ 
 Install dependencies:
 
 ```bash
